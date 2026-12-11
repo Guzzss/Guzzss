@@ -1,14 +1,12 @@
 # 💫 Sobre mim
 
 Olá, meu nome é **Gustavo Teichmann**! 👋  
-**QA Automation Engineer** com **4 anos de experiência** em qualidade de software, atuando na **DBC Company** em projetos do setor financeiro (**Sicredi**).
+**QA Automation Engineer** com **4 anos de experiência** em qualidade de software, atuando na **DBC Company** em projetos do setor financeiro.
 
 🔍 Testes manuais e automatizados: funcionais, integração, sistema, aceitação, interface, API e banco de dados  
 🤖 Automação web e mobile com **Java, Selenium WebDriver, Cucumber (BDD) e Appium**  
 🔌 Automação e validação de APIs REST com **Rest Assured e Postman**  
 💻 Experiência anterior como dev backend com **Java, Spring Boot e Apache Kafka**  
-🎓 Cursando **Análise e Desenvolvimento de Sistemas** na QI Faculdade  
-📍 Gravataí-RS · Disponível para trabalho remoto
 
 ## 🌐 Contato
 
