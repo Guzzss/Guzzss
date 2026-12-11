@@ -1,12 +1,16 @@
 # 💫 Sobre mim
 
-Olá, meu nome é **Gustavo Teichmann**! 👋
+Olá, meu nome é **Gustavo Teichmann**! 👋  
 Sou **Quality Engineer** na **DBC Company**, em Gravataí-RS.
 
-🔍 Foco em garantir a qualidade do software do início ao fim
-🤖 Automação de testes web e de API
-📋 Testes funcionais, regressão e integração contínua
+🔍 Foco em garantir a qualidade do software do início ao fim  
+🤖 Automação de testes web e de API  
+📋 Testes funcionais, regressão e integração contínua  
 🌱 Sempre aprendendo algo novo
+
+## 🌐 Redes
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-teichmann)
 
 ---
 
