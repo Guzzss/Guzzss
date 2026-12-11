@@ -3,11 +3,6 @@
 Olá, meu nome é **Gustavo Teichmann**! 👋  
 **QA Automation Engineer** com **4 anos de experiência** em qualidade de software, atuando na **DBC Company** em projetos do setor financeiro.
 
-🔍 Testes manuais e automatizados: funcionais, integração, sistema, aceitação, interface, API e banco de dados  
-🤖 Automação web e mobile com **Java, Selenium WebDriver, Cucumber (BDD) e Appium**  
-🔌 Automação e validação de APIs REST com **Rest Assured e Postman**  
-💻 Experiência anterior como dev backend com **Java, Spring Boot e Apache Kafka**  
-
 ## 🌐 Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-teichmann)
@@ -58,13 +53,6 @@ Olá, meu nome é **Gustavo Teichmann**! 👋
 ![Qase](https://img.shields.io/badge/Qase-4F46E5?style=for-the-badge)
 ![Scrum](https://img.shields.io/badge/Scrum-009FDA?style=for-the-badge)
 ![Kanban](https://img.shields.io/badge/Kanban-0079BF?style=for-the-badge)
-
----
-
-## 💼 Experiência
-
-**Quality Engineer** · DBC Company — Projeto Sicredi · *out/2022 – atual*  
-**Desenvolvedor de Software** · DBC Company · *fev/2022 – jun/2022*
 
 ---
 
